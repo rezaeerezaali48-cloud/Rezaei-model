@@ -188,3 +188,9 @@ Persian title: ارائه مدل پارادایمی خط‌مشی‌گذاری �
 ## Rights
 
 © The authors. The model and its presentation are shared here for research, policy discussion and citation. Please cite the journal article above when using the model.
+
+## The Rezaei Model: Global Governance for Satellite Internet
+
+- Substack: https://rezaalirezaei1.substack.com/p/the-rezaei-model-global-governance
+- YouTube: https://www.youtube.com/@iranrezaei
+- Flagship episode: https://youtu.be/Q68SI57tVyA
