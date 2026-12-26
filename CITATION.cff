@@ -1,0 +1,62 @@
+cff-version: 1.2.0
+message: "If you use the Rezaei Model, please cite the journal article below."
+title: "The Rezaei Model: A Communications Policymaking Model with an Emphasis on Regulation for Starlink Satellite Internet"
+type: software
+authors:
+  - family-names: "Rezaee Malidarreh"
+    given-names: "R."
+  - family-names: "Farhangi"
+    given-names: "A. A."
+  - family-names: "Delavar"
+    given-names: "A."
+  - family-names: "Dadgaran"
+    given-names: "S. M."
+abstract: >-
+  A grounded-theory paradigmatic model of satellite internet policymaking and
+  regulation, designed specifically for Starlink: 6 categories, 7 constructs,
+  44 indicators, validated with 70 experts (PLS-SEM). Proposed as a global
+  governance framework for satellite internet that the ITU and COPUOS could apply.
+keywords:
+  - Starlink
+  - satellite internet
+  - policymaking
+  - regulation
+  - global governance
+  - ITU
+  - COPUOS
+  - space law
+  - grounded theory
+preferred-citation:
+  type: article
+  title: "A Communications Policymaking Model with an Emphasis on Regulation for Starlink Satellite Internet"
+  authors:
+    - family-names: "Rezaee Malidarreh"
+      given-names: "R."
+    - family-names: "Farhangi"
+      given-names: "A. A."
+    - family-names: "Delavar"
+      given-names: "A."
+    - family-names: "Dadgaran"
+      given-names: "S. M."
+  journal: "Journal of New Media Studies"
+  volume: 12
+  issue: 45
+  start: 43
+  end: 82
+  year: 2026
+  doi: "10.22054/nms.2025.81386.1748"
+references:
+  - type: article
+    title: "Presenting a Paradigmatic Model of Policymaking Based on Legislation for Starlink Satellite Internet"
+    authors:
+      - family-names: "Rezaei Malidareh"
+        given-names: "Reza Ali"
+      - family-names: "Farhangi"
+        given-names: "Ali Akbar"
+    journal: "Journal of Information and Communication Technology"
+    volume: 18
+    issue: "68-69"
+    start: 59
+    end: 71
+    year: 2026
+    url: "https://rimag.ir/en/Article/50671"
